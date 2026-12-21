@@ -3,7 +3,7 @@ module github.com/dal-go/dalgo2clickhouse
 go 1.27.0
 
 require (
-	github.com/ClickHouse/clickhouse-go/v2 v2.52.0
+	github.com/ClickHouse/clickhouse-go/v2 v2.53.0
 	github.com/dal-go/dalgo v0.105.3
 	github.com/dal-go/record v0.1.6-0.20261201094123-a7001b3b931a
 	github.com/shopspring/decimal v1.6.0
