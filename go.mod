@@ -4,14 +4,14 @@ go 1.27.0
 
 require (
 	github.com/ClickHouse/clickhouse-go/v2 v2.53.0
-	github.com/dal-go/dalgo v0.105.3
+	github.com/dal-go/dalgo v0.105.5
 	github.com/dal-go/record v0.1.6-0.20261201094123-a7001b3b931a
 	github.com/shopspring/decimal v1.6.0
 )
 
 require (
 	github.com/ClickHouse/ch-go v0.76.0 // indirect
-	github.com/RoaringBitmap/roaring/v2 v2.33.3 // indirect
+	github.com/RoaringBitmap/roaring/v2 v2.34.0 // indirect
 	github.com/andybalholm/brotli v1.3.0 // indirect
 	github.com/bits-and-blooms/bitset v1.29.0 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
